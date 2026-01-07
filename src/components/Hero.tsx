@@ -10,7 +10,7 @@ export default function Hero() {
     <section className={styles.hero}>
       <div className={styles.logoContainer}>
         <Image
-          src="/logo/caletasur1.jpeg"
+          src="/logo/caletasur1v2.jpeg"
           alt="Caleta Sur"
           width={300}
           height={100}
