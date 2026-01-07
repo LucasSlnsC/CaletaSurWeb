@@ -8,13 +8,13 @@ import terapia from "../../public/lottie/terapia.json";
 export default function Hero() {
   return (
     <section className={styles.hero}>
-      <div className={styles.heroImage}>
+      <div className={styles.logoContainer}>
         <Image
           src="/logo/caletasur1.jpeg"
           alt="Caleta Sur"
-          width={500}
-          height={400}
-          style={{ width: "100%", height: "auto" }}
+          width={300}
+          height={100}
+          style={{ width: "auto", height: "100px" }}
           priority
         />
       </div>

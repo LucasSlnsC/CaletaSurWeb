@@ -3,8 +3,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "La Caleta Sur",
-  description: "Proyecto social La Caleta Sur",
+  title: "Caleta Sur",
+  description: "Proyecto social Caleta Sur",
 };
 
 export default function RootLayout({
