@@ -22,7 +22,7 @@ export default function Hero() {
       <p>
         Organización sin fines de lucro dedicada al acompañamiento integral de
         personas y familias vulnerables, promoviendo su bienestar, inclusión y
-        desarrollo social.
+        desarrollo sociall.
       </p>
 
       <div className={styles.animation}>
