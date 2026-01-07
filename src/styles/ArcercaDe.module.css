@@ -1,0 +1,25 @@
+.wrapper {
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  max-width: 900px;
+  background: white;
+  padding: 70px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.1);
+}
+
+.content h2 {
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.content p {
+  font-size: 20px;
+  line-height: 1.7;
+  text-align: justify;
+}

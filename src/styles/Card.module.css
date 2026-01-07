@@ -1,0 +1,15 @@
+.card {
+  background-color: white;
+  padding: 50px;
+  border-radius: 10px;
+  margin-bottom: 80px;
+}
+
+.card ul {
+  margin: 20px 0;
+  padding-left: 20px;
+}
+
+.card li {
+  margin-bottom: 10px;
+}

@@ -1,0 +1,56 @@
+.hero {
+  width: 100%;
+  background-color: #ffffff; /* fondo blanco full-width */
+  display: flex;
+  flex-direction: column; /* texto arriba, animación abajo */
+  align-items: center; /* centra horizontalmente */
+  justify-content: center; /* centra verticalmente */
+  min-height: 0px; /* altura aproximada desde el header */
+  padding: 80px 300px;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+/* TEXTO */
+.hero h2 {
+  font-size: 64px;
+  font-weight: 800;
+  color: #003f3d; /* mismo color que AcercaDe */
+  margin-bottom: 24px;
+  letter-spacing: -1px;
+  text-align: center; /* centrado horizontal */
+}
+
+.hero p {
+  font-size: 22px;
+  line-height: 1.8;
+  color: #003f3d;
+  margin-bottom: 40px;
+  text-align: center; /* centrado horizontal */
+}
+
+/* ANIMACIÓN */
+.animation {
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h2 {
+    font-size: 48px;
+  }
+
+  .hero p {
+    font-size: 20px;
+  }
+
+  .animation {
+    max-width: 300px;
+  }
+}

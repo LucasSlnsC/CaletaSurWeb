@@ -1,0 +1,90 @@
+.wrapper {
+  max-width: 1900px;
+  max-height: 2000px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* Sección superior */
+.topContent {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 40px;
+  align-items: center;
+}
+
+.card {
+  background: white;
+  padding: 50px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.button {
+  background-color: #2a9d8f;
+  color: white;
+  border: none;
+  padding: 16px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #21867a;
+}
+
+.animation {
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .topContent {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .card {
+    padding: 35px;
+  }
+}
+
+.formCard {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.animationCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0 40px;
+}
+
+.animationCenter > div {
+  width: 500px;
+  max-width: 95%;
+}

@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  padding: 40px 20px;
+}
+
+section {
+  margin-bottom: 80px;
+}
+
+h1,
+h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+.appBody {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #4fbdba;
+}

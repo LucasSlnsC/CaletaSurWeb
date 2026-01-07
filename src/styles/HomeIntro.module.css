@@ -1,0 +1,69 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 140px 20px 80px;
+  background: linear-gradient(180deg, #2a9d8f 0%, #238b7e 100%);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* TEXTO HERO */
+.text {
+  max-width: 560px;
+  color: white;
+}
+
+.text h2 {
+  font-size: 64px;
+  font-weight: 800;
+  margin-bottom: 32px;
+  letter-spacing: -1px;
+}
+
+.text p {
+  font-size: 22px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  opacity: 0.95;
+}
+
+/* IMÁGENES */
+.images {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+}
+
+.images img {
+  width: 260px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .text {
+    margin: 0 auto;
+  }
+
+  .text h2 {
+    font-size: 48px;
+  }
+
+  .text p {
+    font-size: 20px;
+  }
+
+  .images {
+    margin-top: 40px;
+  }
+}
